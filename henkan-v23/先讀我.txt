@@ -1,0 +1,7 @@
+行間 v23｜原始碼
+解壓縮後在終端機進入 henkan-v23，執行：
+  python3 -m http.server 8000 --directory dist
+瀏覽器開啟 http://localhost:8000/ 。自行部署時，網站目錄選 dist。
+不需要資料庫。練習紀錄保存在各自瀏覽器，並不包含於此匯出。
+dist 含 HTML、CSS、JavaScript、2,600 道歷屆題庫、詳解與重點表格及網站所附資產。
+自行對外架站前，請先確認考試資料的再散布條款。
